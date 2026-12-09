@@ -1,0 +1,6 @@
+# Borrower data never goes to GitHub
+data/
+*.csv
+__pycache__/
+.pytest_cache/
+.env
